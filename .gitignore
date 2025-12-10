@@ -1,0 +1,32 @@
+# Ignore VSCode settings
+.vscode/
+
+# Ignore temporary editor files
+*.tmp
+*.bak
+
+# Ignore Bridge temporary files
+.bridge/
+.cache/
+.sessions/
+
+# Ignore Windows junk
+Thumbs.db
+Desktop.ini
+
+# Ignore logs
+*.log
+
+# Ignore Minecraft pack caches created at runtime
+**/pack_cache/
+**/behavior_packs/.cache/
+**/resource_packs/.cache/
+
+# Ignore node_modules if you ever use tools that generate it
+node_modules/
+
+# Ignore compiled scripts (just in case)
+*.js.map
+
+# Ignore MacOS junk (if ever)
+.DS_Store

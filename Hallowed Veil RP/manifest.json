@@ -1,0 +1,52 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"hel.OmEL"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.52"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "Hallowed Veil",
+		"description": "Where it all began",
+		"min_engine_version": [
+			1,
+			21,
+			120
+		],
+		"uuid": "c14a6091-f0a8-4720-a759-100831d76477",
+		"version": [
+			1,
+			0,
+			0
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "abe4394d-d09b-4038-a75d-37ed803c406c",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "ffe5111e-a835-4725-9d21-f60ab7c2abc9",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}

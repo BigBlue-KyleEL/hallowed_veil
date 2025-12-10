@@ -1,0 +1,76 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"hel.OmEL"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.52"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		},
+		"product_type": "addon"
+	},
+	"header": {
+		"name": "HallowedVeil_BP_0033",
+		"description": "VAAxe Test Main Functionality v0.10",
+		"min_engine_version": [
+			1,
+			21,
+			120
+		],
+		"uuid": "6ca663a6-88fc-406c-89b9-a273e56e04a3",
+		"version": [
+			1,
+			0,
+			10
+		]
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "d2a6f51c-0004-42e5-af05-1ecaa3695d9c",
+			"version": [
+				1,
+				0,
+				0
+			]
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "aae2bc0f-e967-4629-963a-3d7bb207046b",
+			"entry": "scripts/main.js",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "c14a6091-f0a8-4720-a759-100831d76477",
+			"version": [
+				1,
+				0,
+				0
+			]
+		},
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.4.0-beta"
+		},
+		{
+			"module_name": "@minecraft/server-gametest",
+			"version": "1.0.0-beta"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "2.1.0-beta"
+		}
+	]
+}
